@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplos de Selectores CSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Ejemplos de selectores en CSS</h1>
+
+  
+  <!-- 1. SELECTORES DE ATRIBUTO -->
+  
+  <h2>1. Selectores de atributo</h2>
+  <!-- cada input tiene un atributo distinto: text, email y password -->
+  <form>
+    <input type="text" placeholder="Nombre">
+    <input type="email" placeholder="Correo electrónico">
+    <input type="password" placeholder="Contraseña">
+  </form>
+
+  <!-- 2. PSEUDOCLASES -->
+  
+  <h2>2. Pseudoclases</h2>
+  <!-- lista de elementos para aplicar first-child, last-child, nth-child y hover -->
+  <ul>
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+    <li>Elemento 4</li>
+  </ul>
+
+  <!-- 3. PSEUDOELEMENTOS -->
+
+  <h2>3. Pseudoelementos</h2>
+  <!-- el párrafo demostrará el uso de ::before y ::selection -->
+  <p class="resaltado">Este párrafo demostrará cómo usar ::before y ::selection.</p>
+
+
+  <!-- 4. COMBINADORES -->
+
+  <h2>4. Combinadores</h2>
+  <!-- dentro de este div aplicaremos descendientes, hijos directos y combinadores adyacentes -->
+  <div class="caja">
+    <h3>Título dentro de la caja</h3>
+    <p>Párrafo dentro de la caja.</p>
+    <span>Texto extra dentro de la caja.</span>
+  </div>
+  <h3>Otro título fuera de la caja</h3>
+</body>
+</html>

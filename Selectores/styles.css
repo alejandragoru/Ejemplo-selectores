@@ -1,0 +1,71 @@
+/* 1. SELECTORES DE ATRIBUTO */
+
+
+/* aplica estilo solo a inputs cuyo atributo type sea "email" */
+input[type="email"] {
+  border: 2px solid green;
+  background-color: #eaffea; /* verde claro */
+}
+
+/* aplica estilo solo a inputs cuyo atributo type sea "password" */
+input[type="password"] {
+  border: 2px solid red;
+  background-color: #ffeaea; /* rojo claro */
+}
+
+
+/* 2. PSEUDOCLASES */
+
+
+/* selecciona el PRIMER li de la lista */
+ul li:first-child {
+  color: blue;
+}
+
+/* selecciona el ÚLTIMO li de la lista */
+ul li:last-child {
+  color: purple;
+}
+
+/* selecciona el SEGUNDO li específicamente */
+ul li:nth-child(2) {
+  font-weight: bold;
+}
+
+/* cambia el fondo cuando el mouse pasa encima */
+ul li:hover {
+  background-color: lightyellow;
+}
+
+
+/* 3. PSEUDOELEMENTOS */
+
+/* ::before agrega contenido antes del texto real */
+p.resaltado::before {
+  content: "👉 "; /* añade un emoji "antes" del párrafo */
+  color: orange;
+}
+
+/* ::selection cambia el estilo del texto "solo" cuando el usuario lo selecciona */
+p.resaltado::selection {
+  background-color: black;
+  color: white;
+}
+
+/* 4.combinadores */
+
+
+/* descendiente: cualquier h3 dentro de caja */
+.caja h3 {
+  color: darkred;
+}
+
+/* hijo directo: solo el p que es hijo "directo" de .caja */
+.caja > p {
+  font-style: italic;
+}
+
+/* combinador adyacente: selecciona el h3 que está "justo despues" del div.caja */
+.caja + h3 {
+  text-decoration: underline;
+}
